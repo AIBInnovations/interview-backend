@@ -48,7 +48,6 @@ coverage.xml
 *,cover
 
 # IDE/editor configs
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -62,3 +61,5 @@ coverage.xml
 
 # Windows
 Thumbs.db
+config.bat
+node_modules
